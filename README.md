@@ -1,0 +1,2 @@
+2D Car Parking Game (August 2025) 
+A desktop game developed in C++ using OpenGL and GLUT. The game challenges players to navigate a car through various obstacles and successfully park it before the time limit expires. It features real-time rendering, keyboard-controlled movement, collision detection, obstacle interaction, and a countdown timer for an engaging gameplay experience. Developed as part of the Computer Graphics course.

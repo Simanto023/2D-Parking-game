@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_layout_file>
+	<FileVersion major="1" minor="0" />
+	<ActiveTarget name="Debug" />
+	<File name="main.cpp" open="1" top="1" tabpos="1" split="0" active="1" splitpos="0" zoom_1="2" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="66768" topLine="97" />
+		</Cursor>
+		<Folding>
+			<Collapse line="36" />
+			<Collapse line="43" />
+			<Collapse line="62" />
+			<Collapse line="81" />
+			<Collapse line="112" />
+			<Collapse line="142" />
+			<Collapse line="147" />
+			<Collapse line="153" />
+			<Collapse line="164" />
+			<Collapse line="175" />
+			<Collapse line="186" />
+			<Collapse line="202" />
+			<Collapse line="227" />
+			<Collapse line="236" />
+			<Collapse line="243" />
+			<Collapse line="265" />
+			<Collapse line="336" />
+			<Collapse line="371" />
+			<Collapse line="696" />
+			<Collapse line="1812" />
+			<Collapse line="2419" />
+			<Collapse line="2437" />
+			<Collapse line="2456" />
+			<Collapse line="2474" />
+			<Collapse line="2530" />
+			<Collapse line="2553" />
+			<Collapse line="2562" />
+			<Collapse line="2609" />
+		</Folding>
+	</File>
+</CodeBlocks_layout_file>
